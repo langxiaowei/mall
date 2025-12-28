@@ -1,0 +1,31 @@
+server:
+  port: 8066
+spring:
+  application:
+    name: order-timeout-cancle
+  rabbitmq:
+    host: localhost
+    port: 5672
+    virtual-host: host1
+    username: rabbitmq
+    password: rabbitmq
+eureka:
+  client:
+    service-url:
+      defaultZone: http://zhangsan:123456@localhost:7001/eureka/
+# Feign / Ribbon 超时配置
+ribbon:
+  ReadTimeout: 5000        # 默认 1000ms，改成 5 秒
+  ConnectTimeout: 2000     # 连接超时也设长一点
+
+feign:
+  hystrix:
+    enabled: true          # 你本来就开启了
+
+hystrix:
+  command:
+    default:
+      execution:
+        isolation:
+          thread:
+            timeoutInMilliseconds: 5000   # 默认 1000ms，改成 5 秒

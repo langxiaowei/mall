@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.qfedu.stock.dao.ProductSkuMapper">
+    <!-- 扣库存 -->
+    <update id="decrStockByCount">
+    update product_sku
+    set stock = stock - #{count}
+    where sku_id = #{skuId}
+      and stock >= #{count}
+    </update>
+
+    <!-- 归还库存 -->
+    <update id="incrStockByCount">
+    update product_sku
+    set stock = stock + #{count}
+    where sku_id = #{skuId}
+    </update>
+
+</mapper>

@@ -1,0 +1,37 @@
+spring:
+  application:
+    name: zipkin-server
+
+server:
+  port: 9411
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: '*'
+  metrics:
+    web:
+      server:
+        request:
+          autotime:
+            enabled: false
+
+zipkin:
+  # 存储方式，可选：mem（内存）、mysql、elasticsearch
+  storage:
+    type: mysql  # 建议你改成 mysql
+    mysql:
+      host: localhost
+      port: 3306
+      username: root
+      password: root
+      db: zipkin
+      max-active: 10
+  collector:
+    sample-rate: 1.0  # 采样率，1.0=100%
+
+logging:
+  level:
+    root: info
+    org.springframework.web: warn

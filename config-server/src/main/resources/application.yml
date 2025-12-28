@@ -1,0 +1,19 @@
+server:
+  port: 8889
+
+spring:
+  application:
+    name: config-server
+  profiles:
+    active: native
+  cloud:
+    config:
+      server:
+        native:
+          # ⚠️ 重点：改成你自己电脑上的绝对路径
+          search-locations: file:Z:/Windows10/Idea-WorkSpace/fmmall3-config/files
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://zhangsan:123456@localhost:7001/eureka

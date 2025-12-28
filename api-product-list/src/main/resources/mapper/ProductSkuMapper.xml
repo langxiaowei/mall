@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.qfedu.fmmall.productlist.dao.ProductSkuMapper">
+
+    <!-- 根据商品ID查询该商品的所有SKU -->
+    <select id="selectByProductId"
+            parameterType="string"
+            resultType="com.qfedu.fmmall.entity.ProductSku">
+
+        SELECT
+            sku_id,
+            product_id,
+            sku_name,
+            sku_img,
+            untitled,
+            original_price,
+            sell_price,
+            discounts,
+            stock,
+            create_time,
+            update_time,
+            status
+        FROM product_sku
+        WHERE product_id = #{productId}
+    </select>
+
+</mapper>

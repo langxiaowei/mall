@@ -1,0 +1,21 @@
+server:
+  port: 8001
+spring:
+  application:
+    name: api-user-login
+  redis:
+    port: 6379
+    host: localhost
+    database: 0
+    password:
+eureka:
+  client:
+    service-url:
+      defaultZone: http://zhangsan:123456@localhost:7001/eureka
+
+feign:
+  hystrix:
+    enabled: true
+
+jwt:
+  secret: change-me-please-32-bytes-minimum-xxx-2025

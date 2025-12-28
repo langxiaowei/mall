@@ -1,0 +1,48 @@
+server:
+  port: 9045
+spring:
+  application:
+    name: orderitem-add
+  datasource:
+    driver-class-name: com.mysql.jdbc.Driver
+    username: root
+    password: root
+    url: jdbc:mysql://localhost:3306/fmmall2?characterEncoding=utf-8
+  zipkin:
+    enabled: true
+    base-url: http://localhost:9411
+  sleuth:
+    sampler:
+      probability: 1
+eureka:
+  client:
+    service-url:
+      defaultZone: http://zhangsan:123456@localhost:7001/eureka
+mybatis:
+  mapper-locations: classpath:mappers/*Mapper.xml
+  type-aliases-package: com.qfedu.fmmall.entity
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+logging:
+  level:
+    com.qfedu.orderitem.dao: debug
+    org.mybatis: debug
+    tk.mybatis: debug
+seata:
+  enabled: true
+  application-id: orderitem-add         # 一般用 spring.application.name
+  tx-service-group: fmmall_tx_group  # 事务组名称，各服务要一致
+
+  service:
+    vgroup-mapping:
+      fmmall_tx_group: default       # 事务组映射到 default 集群
+    enable-degrade: false
+    disable-global-transaction: false
+
+  config:
+    type: file
+
+  registry:
+    type: file
+
+

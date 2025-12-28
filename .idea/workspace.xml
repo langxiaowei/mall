@@ -1,0 +1,681 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="62757e8d-6895-46b1-99a8-25359f379e33" name="Default Changelist" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="mapper" />
+        <option value="JUnit4 Test Class" />
+        <option value="Enum" />
+        <option value="logback-spring" />
+        <option value="Interface" />
+        <option value="FxmlFile" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="localRepository" value="C:\Maven\apache-maven-3.6.3\localRepo" />
+        <option name="userSettingsFile" value="C:\Maven\apache-maven-3.6.3\conf\settings.xml" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="MavenRunner">
+    <option name="skipTests" value="true" />
+  </component>
+  <component name="ProjectId" id="1r6inCJtGVmverxf2OIpibz5Ufp" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="RequestMappingsPanelOrder0" value="0" />
+    <property name="RequestMappingsPanelOrder1" value="1" />
+    <property name="RequestMappingsPanelWidth0" value="75" />
+    <property name="RequestMappingsPanelWidth1" value="75" />
+    <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
+    <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="aspect.path.notification.shown" value="true" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
+    <property name="project.structure.last.edited" value="Modules" />
+    <property name="project.structure.proportion" value="0.0" />
+    <property name="project.structure.side.proportion" value="0.0" />
+  </component>
+  <component name="ReactorSettings">
+    <option name="notificationShown" value="true" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CreateTestDialog.RecentsKey">
+      <recent name="com.qfedu.fmmall.dao" />
+    </key>
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="com.qfedu.fmmall" />
+    </key>
+    <key name="CreateTestDialog.Recents.Supers">
+      <recent name="" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.qfedu.order.dao" />
+      <recent name="com.qfedu.fmmall.beans" />
+      <recent name="com.qfedu.fmmall.entity" />
+      <recent name="com.qfedu.fmmall.dao" />
+      <recent name="com.qfedu.fmmall.service.job" />
+    </key>
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="Z:\Windows10\Idea-WorkSpace\fmmall3\shopcart-del\src\main\resources" />
+      <recent name="Z:\Windows10\Idea-WorkSpace\fmmall3\stock-update\src\main\resources" />
+      <recent name="Z:\Windows10\Idea-WorkSpace\fmmall3\orderitem-add\src\main\resources" />
+      <recent name="Z:\Windows10\Idea-WorkSpace\fmmall3\api-order-submit\src\main\resources" />
+      <recent name="Z:\Windows10\Idea-WorkSpace\fmmall3\api-product-list\src\main\resources\mapper" />
+    </key>
+  </component>
+  <component name="RunDashboard">
+    <option name="configurationTypes">
+      <set>
+        <option value="SpringBootApplicationConfigurationType" />
+      </set>
+    </option>
+  </component>
+  <component name="RunManager" selected="Spring Boot.ApiOrderSubmitApplication">
+    <configuration name="GenTokenApp" type="Application" factoryName="Application">
+      <option name="ALTERNATIVE_JRE_PATH" value="1.8" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="MAIN_CLASS_NAME" value="com.example.gatewayserver.util.GenToken" />
+      <module name="gateway-server" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MyFrame" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.qfedu.fmmall.test.MyFrame" />
+      <module name="common" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.qfedu.fmmall.test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Testmain" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.qfedu.fmmall.service.impl.Testmain" />
+      <module name="service" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.qfedu.fmmall.service.impl.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ImportProductInfoIntoESTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="api-product-list" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.qfedu.fmmall.productlist.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.qfedu.fmmall.productlist" />
+      <option name="MAIN_CLASS_NAME" value="com.qfedu.fmmall.productlist.ImportProductInfoIntoESTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ImportProductInfoIntoES.testImportData" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="api" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.qfedu.fmmall.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.qfedu.fmmall" />
+      <option name="MAIN_CLASS_NAME" value="com.qfedu.fmmall.ImportProductInfoIntoES" />
+      <option name="METHOD_NAME" value="testImportData" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ApiApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" singleton="true" temporary="true" nameIsGenerated="true">
+      <module name="api" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.qfedu.fmmall.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.qfedu.fmmall.ApiApplication" />
+      <option name="ALTERNATIVE_JRE_PATH" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ApiOrderSubmitApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="api-order-submit" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.qfedu.api.ApiOrderSubmitApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ApiProductListApplication (1)" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="api-product-list" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.qfedu.fmmall.productlist.ApiProductListApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ApiProductListApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="api-product-list" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.qfedu.fmmall.productlist.productlist.ApiProductListApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ApiUserLoginApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" singleton="false">
+      <module name="api-user-login" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.qfedu.api.ApiUserLoginApplication" />
+      <option name="ALTERNATIVE_JRE_PATH" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ApiUserRegistApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="api-user-regist" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.qfedu.api.ApiUserRegistApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ConfigServerApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="config-server" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.qfedu.config.ConfigServerApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="EurekaServerApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="eureka-server" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.qfedu.eureka.server.EurekaServerApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="GatewayServerApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="gateway-server" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.gatewayserver.GatewayServerApplication" />
+      <option name="WORKING_DIRECTORY" value="file://$PROJECT_DIR$" />
+      <option name="ALTERNATIVE_JRE_PATH" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="OrderAddApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="order-add" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.qfedu.order.OrderAddApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="OrderCloseApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="order-close" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.qfedu.order.OrderCloseApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="OrderQuerybyidApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="order-querybyid" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.qfedu.order.OrderQuerybyidApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="OrderStatusUpdateApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="order-status-update" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.qfedu.order.OrderStatusUpdateApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="OrderTimeoutCancleApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="order-timeout-cancle" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.qfedu.order.OrderTimeoutCancleApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="OrderTimeoutQueryApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="order-timeout-query" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.qfedu.order.OrderTimeoutQueryApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="OrderitemAddApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="orderitem-add" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.qfedu.orderitem.OrderitemAddApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="OrderitemQueryApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="orderitem-query" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.qfedu.orderitem.OrderitemQueryApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ProductSkuQueryApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="product-sku-query" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.qfedu.product.sku.ProductSkuQueryApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ShopcartDelApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="shopcart-del" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.qfedu.shopcart.ShopcartDelApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="StockQueryApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="stock-query" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.qfedu.stock.StockQueryApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="StockUpdateApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="stock-update" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.qfedu.stock.StockUpdateApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="UserCheckApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="user-check" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.qfedu.user.UserCheckApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="UserSaveApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="user-save" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.qfedu.user.UserSaveApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ZipkinServerApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="zipkin-server" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.qfedu.zipkin.ZipkinServerApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="Application.GenTokenApp" />
+      <item itemvalue="Application.MyFrame" />
+      <item itemvalue="Application.Testmain" />
+      <item itemvalue="JUnit.ImportProductInfoIntoESTest" />
+      <item itemvalue="JUnit.ImportProductInfoIntoES.testImportData" />
+      <item itemvalue="Spring Boot.ApiOrderSubmitApplication" />
+      <item itemvalue="Spring Boot.ApiProductListApplication" />
+      <item itemvalue="Spring Boot.ApiProductListApplication (1)" />
+      <item itemvalue="Spring Boot.ApiUserLoginApplication" />
+      <item itemvalue="Spring Boot.ApiUserRegistApplication" />
+      <item itemvalue="Spring Boot.ConfigServerApplication" />
+      <item itemvalue="Spring Boot.EurekaServerApplication" />
+      <item itemvalue="Spring Boot.GatewayServerApplication" />
+      <item itemvalue="Spring Boot.OrderAddApplication" />
+      <item itemvalue="Spring Boot.OrderCloseApplication" />
+      <item itemvalue="Spring Boot.OrderQuerybyidApplication" />
+      <item itemvalue="Spring Boot.OrderStatusUpdateApplication" />
+      <item itemvalue="Spring Boot.OrderTimeoutCancleApplication" />
+      <item itemvalue="Spring Boot.OrderTimeoutQueryApplication" />
+      <item itemvalue="Spring Boot.OrderitemAddApplication" />
+      <item itemvalue="Spring Boot.OrderitemQueryApplication" />
+      <item itemvalue="Spring Boot.ProductSkuQueryApplication" />
+      <item itemvalue="Spring Boot.ShopcartDelApplication" />
+      <item itemvalue="Spring Boot.StockQueryApplication" />
+      <item itemvalue="Spring Boot.StockUpdateApplication" />
+      <item itemvalue="Spring Boot.UserCheckApplication" />
+      <item itemvalue="Spring Boot.UserSaveApplication" />
+      <item itemvalue="Spring Boot.ZipkinServerApplication" />
+      <item itemvalue="Spring Boot.ApiApplication" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.ImportProductInfoIntoES.testImportData" />
+        <item itemvalue="JUnit.ImportProductInfoIntoESTest" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SvnConfiguration">
+    <configuration />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="62757e8d-6895-46b1-99a8-25359f379e33" name="Default Changelist" comment="" />
+      <created>1618303104362</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1618303104362</updated>
+      <workItem from="1618303108760" duration="2904000" />
+      <workItem from="1618326178021" duration="1807000" />
+      <workItem from="1618363321589" duration="11134000" />
+      <workItem from="1618448963678" duration="15454000" />
+      <workItem from="1618535285847" duration="11226000" />
+      <workItem from="1618798558793" duration="7191000" />
+      <workItem from="1619109678837" duration="755000" />
+      <workItem from="1619140287828" duration="14402000" />
+      <workItem from="1619286575531" duration="646000" />
+      <workItem from="1619312775715" duration="12056000" />
+      <workItem from="1619399284111" duration="8274000" />
+      <workItem from="1619449862149" duration="712000" />
+      <workItem from="1619485822026" duration="6951000" />
+      <workItem from="1619573421760" duration="10834000" />
+      <workItem from="1619657908251" duration="8659000" />
+      <workItem from="1619717966397" duration="1402000" />
+      <workItem from="1619722012059" duration="3000" />
+      <workItem from="1619744645727" duration="12125000" />
+      <workItem from="1620263303499" duration="18819000" />
+      <workItem from="1620349724010" duration="13548000" />
+      <workItem from="1620435262884" duration="13568000" />
+      <workItem from="1620462867441" duration="2492000" />
+      <workItem from="1620577444047" duration="1226000" />
+      <workItem from="1620608680752" duration="13194000" />
+      <workItem from="1620695817384" duration="1532000" />
+      <workItem from="1620698892933" duration="8011000" />
+      <workItem from="1620781727415" duration="2237000" />
+      <workItem from="1620898816396" duration="1134000" />
+      <workItem from="1620954700250" duration="7433000" />
+      <workItem from="1621180109767" duration="828000" />
+      <workItem from="1621309089624" duration="640000" />
+      <workItem from="1621325696527" duration="4479000" />
+      <workItem from="1621360767230" duration="1269000" />
+      <workItem from="1621388700675" duration="8603000" />
+      <workItem from="1621487874135" duration="6438000" />
+      <workItem from="1621563220475" duration="11623000" />
+      <workItem from="1621646570919" duration="9388000" />
+      <workItem from="1621779420814" duration="3387000" />
+      <workItem from="1621820743889" duration="2007000" />
+      <workItem from="1621905276967" duration="3044000" />
+      <workItem from="1621993336685" duration="8977000" />
+      <workItem from="1622085796920" duration="79000" />
+      <workItem from="1622117428434" duration="1999000" />
+      <workItem from="1622449579748" duration="3627000" />
+      <workItem from="1622512190791" duration="22640000" />
+      <workItem from="1622596856774" duration="26273000" />
+      <workItem from="1622654144175" duration="206000" />
+      <workItem from="1622664502962" duration="6000" />
+      <workItem from="1622681525353" duration="4188000" />
+      <workItem from="1622709265718" duration="5824000" />
+      <workItem from="1623143574677" duration="6788000" />
+      <workItem from="1623228441994" duration="81000" />
+      <workItem from="1623295736518" duration="323000" />
+      <workItem from="1623325535752" duration="4479000" />
+      <workItem from="1623718099286" duration="7465000" />
+      <workItem from="1623768889698" duration="3250000" />
+      <workItem from="1623772508418" duration="212000" />
+      <workItem from="1760690296901" duration="1687000" />
+      <workItem from="1760925828762" duration="2387000" />
+      <workItem from="1760933149370" duration="10660000" />
+      <workItem from="1760944788749" duration="267000" />
+      <workItem from="1760949645370" duration="548000" />
+      <workItem from="1760950980773" duration="85000" />
+      <workItem from="1760951087790" duration="3346000" />
+      <workItem from="1760963290114" duration="7759000" />
+      <workItem from="1761009072609" duration="901000" />
+      <workItem from="1761010403706" duration="169000" />
+      <workItem from="1761112686385" duration="240000" />
+      <workItem from="1761115344436" duration="8168000" />
+      <workItem from="1761183372150" duration="3881000" />
+      <workItem from="1761198075042" duration="10783000" />
+      <workItem from="1761228940095" duration="1832000" />
+      <workItem from="1761271186135" duration="4613000" />
+      <workItem from="1761283768427" duration="6721000" />
+      <workItem from="1761292948693" duration="3415000" />
+      <workItem from="1761314455490" duration="2070000" />
+      <workItem from="1761527620006" duration="148000" />
+      <workItem from="1761717802589" duration="12459000" />
+      <workItem from="1761744963355" duration="1840000" />
+      <workItem from="1761786669569" duration="7563000" />
+      <workItem from="1761797569422" duration="15223000" />
+      <workItem from="1761915729071" duration="16160000" />
+      <workItem from="1761960571560" duration="11320000" />
+      <workItem from="1762080793571" duration="10225000" />
+      <workItem from="1762131404953" duration="7090000" />
+      <workItem from="1762144410970" duration="8972000" />
+      <workItem from="1762155698914" duration="3914000" />
+      <workItem from="1762176845740" duration="4897000" />
+      <workItem from="1762218259394" duration="6272000" />
+      <workItem from="1762229227155" duration="1386000" />
+      <workItem from="1762236596074" duration="2047000" />
+      <workItem from="1762350823112" duration="99000" />
+      <workItem from="1762351516827" duration="2735000" />
+      <workItem from="1762397931321" duration="39000" />
+      <workItem from="1762421080146" duration="947000" />
+      <workItem from="1762671352978" duration="3930000" />
+      <workItem from="1762694713520" duration="690000" />
+      <workItem from="1762698460047" duration="1171000" />
+      <workItem from="1762737172400" duration="5116000" />
+      <workItem from="1762749723725" duration="3176000" />
+      <workItem from="1762756372068" duration="1424000" />
+      <workItem from="1762826430322" duration="1129000" />
+      <workItem from="1762866541832" duration="43000" />
+      <workItem from="1762946052613" duration="144000" />
+      <workItem from="1763104283824" duration="112000" />
+      <workItem from="1763106800585" duration="76000" />
+      <workItem from="1763124277563" duration="1341000" />
+      <workItem from="1763264797623" duration="217000" />
+      <workItem from="1763293174974" duration="948000" />
+      <workItem from="1763296948189" duration="677000" />
+      <workItem from="1763298922032" duration="173000" />
+      <workItem from="1763344427499" duration="22712000" />
+      <workItem from="1763432112601" duration="2118000" />
+      <workItem from="1763451148613" duration="498000" />
+      <workItem from="1763457570472" duration="1485000" />
+      <workItem from="1763472426994" duration="4260000" />
+      <workItem from="1763514421724" duration="8363000" />
+      <workItem from="1763530359750" duration="8578000" />
+      <workItem from="1763550533082" duration="4070000" />
+      <workItem from="1763602479630" duration="3528000" />
+      <workItem from="1763618104641" duration="5837000" />
+      <workItem from="1763625424179" duration="425000" />
+      <workItem from="1763626055835" duration="6202000" />
+      <workItem from="1763641484328" duration="5166000" />
+      <workItem from="1763687684079" duration="6173000" />
+      <workItem from="1763701001883" duration="8823000" />
+      <workItem from="1763732198591" duration="1280000" />
+      <workItem from="1763735589232" duration="948000" />
+      <workItem from="1763827256805" duration="4189000" />
+      <workItem from="1763884100131" duration="9465000" />
+      <workItem from="1763910778162" duration="753000" />
+      <workItem from="1763948010715" duration="663000" />
+      <workItem from="1763968103693" duration="2014000" />
+      <workItem from="1763972050838" duration="5342000" />
+      <workItem from="1763992390493" duration="1879000" />
+      <workItem from="1764036943555" duration="3324000" />
+      <workItem from="1764045753340" duration="7960000" />
+      <workItem from="1764055412854" duration="974000" />
+      <workItem from="1764061440249" duration="2188000" />
+      <workItem from="1764075778629" duration="5536000" />
+      <workItem from="1764083900144" duration="1101000" />
+      <workItem from="1764125203944" duration="1834000" />
+      <workItem from="1764132120984" duration="13036000" />
+      <workItem from="1764160318280" duration="4752000" />
+      <workItem from="1764207021532" duration="3714000" />
+      <workItem from="1764221214589" duration="13719000" />
+      <workItem from="1764246626781" duration="8337000" />
+      <workItem from="1764293413740" duration="5207000" />
+      <workItem from="1764303873804" duration="9997000" />
+      <workItem from="1764338470892" duration="6041000" />
+      <workItem from="1764386776912" duration="2514000" />
+      <workItem from="1764424670746" duration="2021000" />
+      <workItem from="1764638780632" duration="5770000" />
+      <workItem from="1764649068364" duration="15544000" />
+      <workItem from="1764690302082" duration="1024000" />
+      <workItem from="1764725717656" duration="5430000" />
+      <workItem from="1764738194772" duration="15454000" />
+      <workItem from="1764773247875" duration="4496000" />
+      <workItem from="1764810877282" duration="1354000" />
+      <workItem from="1764812792565" duration="4518000" />
+      <workItem from="1764827484510" duration="1044000" />
+      <workItem from="1764902788789" duration="1706000" />
+      <workItem from="1764912535858" duration="4976000" />
+      <workItem from="1765007349615" duration="1585000" />
+      <workItem from="1765076753521" duration="901000" />
+      <workItem from="1765079495242" duration="3721000" />
+      <workItem from="1765158280164" duration="14019000" />
+      <workItem from="1765175701943" duration="10232000" />
+      <workItem from="1765243014915" duration="8000000" />
+      <workItem from="1765256288556" duration="1214000" />
+      <workItem from="1765267159694" duration="1395000" />
+      <workItem from="1765503646028" duration="1160000" />
+      <workItem from="1765535662256" duration="512000" />
+      <workItem from="1766386479811" duration="693000" />
+      <workItem from="1766482090210" duration="159000" />
+      <workItem from="1766488029331" duration="44000" />
+      <workItem from="1766575240793" duration="1660000" />
+      <workItem from="1766901525570" duration="295000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="2" />
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="267" y="174" key="#Console" timestamp="1765119854173">
+      <screen x="0" y="0" width="1440" height="860" />
+    </state>
+    <state x="267" y="174" key="#Console/0.0.1440.860@0.0.1440.860" timestamp="1765119854173" />
+    <state x="359" y="0" width="735" height="860" key="#EurekaServerApplication" timestamp="1761920473327">
+      <screen x="0" y="0" width="1440" height="860" />
+    </state>
+    <state x="359" y="0" width="735" height="860" key="#EurekaServerApplication/0.0.1440.860@0.0.1440.860" timestamp="1761920473327" />
+    <state x="359" y="24" width="735" height="811" key="#GatewayServerApplication" timestamp="1761920447941">
+      <screen x="0" y="0" width="1440" height="860" />
+    </state>
+    <state x="359" y="24" width="735" height="811" key="#GatewayServerApplication/0.0.1440.860@0.0.1440.860" timestamp="1761920447941" />
+    <state x="201" y="4" key="#Project_Structure" timestamp="1764730887740">
+      <screen x="0" y="0" width="1440" height="860" />
+    </state>
+    <state x="201" y="4" key="#Project_Structure/0.0.1440.860@0.0.1440.860" timestamp="1764730887740" />
+    <state x="359" y="24" key="#ZipkinServerApplication" timestamp="1760964952846">
+      <screen x="0" y="0" width="1440" height="860" />
+    </state>
+    <state x="359" y="24" key="#ZipkinServerApplication/0.0.1440.860@0.0.1440.860" timestamp="1760964952846" />
+    <state x="176" y="85" key="#com.intellij.execution.impl.EditConfigurationsDialog" timestamp="1762095384050">
+      <screen x="0" y="0" width="1440" height="860" />
+    </state>
+    <state x="176" y="85" key="#com.intellij.execution.impl.EditConfigurationsDialog/0.0.1440.860@0.0.1440.860" timestamp="1762095384050" />
+    <state x="526" y="135" key="#com.intellij.ide.util.MemberChooser" timestamp="1761964575722">
+      <screen x="0" y="0" width="1440" height="860" />
+    </state>
+    <state x="526" y="135" key="#com.intellij.ide.util.MemberChooser/0.0.1440.860@0.0.1440.860" timestamp="1761964575722" />
+    <state x="452" y="220" key="#com.intellij.ide.util.TreeClassChooserDialog" timestamp="1761920304724">
+      <screen x="0" y="0" width="1440" height="860" />
+    </state>
+    <state x="452" y="220" key="#com.intellij.ide.util.TreeClassChooserDialog/0.0.1440.860@0.0.1440.860" timestamp="1761920304724" />
+    <state x="451" y="176" key="#com.intellij.refactoring.safeDelete.UnsafeUsagesDialog" timestamp="1764052674481">
+      <screen x="0" y="0" width="1440" height="860" />
+    </state>
+    <state x="451" y="176" key="#com.intellij.refactoring.safeDelete.UnsafeUsagesDialog/0.0.1440.860@0.0.1440.860" timestamp="1764052674481" />
+    <state x="146" y="233" key="FileChooserDialogImpl" timestamp="1765272783528">
+      <screen x="0" y="0" width="1440" height="860" />
+    </state>
+    <state x="146" y="233" key="FileChooserDialogImpl/0.0.1440.860@0.0.1440.860" timestamp="1765272783528" />
+    <state width="1398" height="346" key="GridCell.Tab.0.bottom" timestamp="1766901822626">
+      <screen x="0" y="0" width="1440" height="860" />
+    </state>
+    <state width="1398" height="346" key="GridCell.Tab.0.bottom/0.0.1440.860@0.0.1440.860" timestamp="1766901822626" />
+    <state width="1398" height="346" key="GridCell.Tab.0.center" timestamp="1766901822626">
+      <screen x="0" y="0" width="1440" height="860" />
+    </state>
+    <state width="1398" height="346" key="GridCell.Tab.0.center/0.0.1440.860@0.0.1440.860" timestamp="1766901822626" />
+    <state width="1398" height="346" key="GridCell.Tab.0.left" timestamp="1766901822626">
+      <screen x="0" y="0" width="1440" height="860" />
+    </state>
+    <state width="1398" height="346" key="GridCell.Tab.0.left/0.0.1440.860@0.0.1440.860" timestamp="1766901822626" />
+    <state width="1398" height="346" key="GridCell.Tab.0.right" timestamp="1766901822626">
+      <screen x="0" y="0" width="1440" height="860" />
+    </state>
+    <state width="1398" height="346" key="GridCell.Tab.0.right/0.0.1440.860@0.0.1440.860" timestamp="1766901822626" />
+    <state width="977" height="216" key="GridCell.Tab.1.bottom" timestamp="1765257507640">
+      <screen x="0" y="0" width="1440" height="860" />
+    </state>
+    <state width="977" height="216" key="GridCell.Tab.1.bottom/0.0.1440.860@0.0.1440.860" timestamp="1765257507640" />
+    <state width="977" height="216" key="GridCell.Tab.1.center" timestamp="1765257507640">
+      <screen x="0" y="0" width="1440" height="860" />
+    </state>
+    <state width="977" height="216" key="GridCell.Tab.1.center/0.0.1440.860@0.0.1440.860" timestamp="1765257507640" />
+    <state width="977" height="216" key="GridCell.Tab.1.left" timestamp="1765257507639">
+      <screen x="0" y="0" width="1440" height="860" />
+    </state>
+    <state width="977" height="216" key="GridCell.Tab.1.left/0.0.1440.860@0.0.1440.860" timestamp="1765257507639" />
+    <state width="977" height="216" key="GridCell.Tab.1.right" timestamp="1765257507640">
+      <screen x="0" y="0" width="1440" height="860" />
+    </state>
+    <state width="977" height="216" key="GridCell.Tab.1.right/0.0.1440.860@0.0.1440.860" timestamp="1765257507640" />
+    <state width="977" height="445" key="GridCell.Tab.2.bottom" timestamp="1765255031844">
+      <screen x="0" y="0" width="1440" height="860" />
+    </state>
+    <state width="977" height="445" key="GridCell.Tab.2.bottom/0.0.1440.860@0.0.1440.860" timestamp="1765255031844" />
+    <state width="977" height="445" key="GridCell.Tab.2.center" timestamp="1765255031843">
+      <screen x="0" y="0" width="1440" height="860" />
+    </state>
+    <state width="977" height="445" key="GridCell.Tab.2.center/0.0.1440.860@0.0.1440.860" timestamp="1765255031843" />
+    <state width="977" height="445" key="GridCell.Tab.2.left" timestamp="1765255031843">
+      <screen x="0" y="0" width="1440" height="860" />
+    </state>
+    <state width="977" height="445" key="GridCell.Tab.2.left/0.0.1440.860@0.0.1440.860" timestamp="1765255031843" />
+    <state width="977" height="445" key="GridCell.Tab.2.right" timestamp="1765255031843">
+      <screen x="0" y="0" width="1440" height="860" />
+    </state>
+    <state width="977" height="445" key="GridCell.Tab.2.right/0.0.1440.860@0.0.1440.860" timestamp="1765255031843" />
+    <state x="222" y="74" key="SettingsEditor" timestamp="1763629555513">
+      <screen x="0" y="0" width="1440" height="860" />
+    </state>
+    <state x="222" y="74" key="SettingsEditor/0.0.1440.860@0.0.1440.860" timestamp="1763629555513" />
+    <state x="422" y="163" width="616" height="532" key="find.popup" timestamp="1763358882798">
+      <screen x="0" y="0" width="1440" height="860" />
+    </state>
+    <state x="422" y="163" width="616" height="532" key="find.popup/0.0.1440.860@0.0.1440.860" timestamp="1763358882798" />
+    <state x="86" y="40" key="new project wizard" timestamp="1765272787117">
+      <screen x="0" y="0" width="1440" height="860" />
+    </state>
+    <state x="86" y="40" key="new project wizard/0.0.1440.860@0.0.1440.860" timestamp="1765272787117" />
+    <state x="383" y="181" width="672" height="678" key="search.everywhere.popup" timestamp="1762136136237">
+      <screen x="0" y="0" width="1440" height="860" />
+    </state>
+    <state x="383" y="181" width="672" height="678" key="search.everywhere.popup/0.0.1440.860@0.0.1440.860" timestamp="1762136136237" />
+  </component>
+  <component name="XDebuggerManager">
+    <watches-manager>
+      <configuration name="SpringBootApplicationConfigurationType">
+        <watch expression="map" />
+      </configuration>
+    </watches-manager>
+  </component>
+</project>

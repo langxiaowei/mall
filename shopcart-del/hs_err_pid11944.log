@@ -1,0 +1,229 @@
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (malloc) failed to allocate 32784 bytes for Chunk::new
+# Possible reasons:
+#   The system is out of physical RAM or swap space
+#   In 32 bit mode, the process size limit was hit
+# Possible solutions:
+#   Reduce memory load on the system
+#   Increase physical memory or swap space
+#   Check if swap backing store is full
+#   Use 64 bit Java on a 64 bit OS
+#   Decrease Java heap size (-Xmx/-Xms)
+#   Decrease number of Java threads
+#   Decrease Java thread stack sizes (-Xss)
+#   Set larger code cache with -XX:ReservedCodeCacheSize=
+# This output file may be truncated or incomplete.
+#
+#  Out of Memory Error (allocation.cpp:390), pid=11944, tid=0x0000000000002e20
+#
+# JRE version: Java(TM) SE Runtime Environment (8.0_161-b12) (build 1.8.0_161-b12)
+# Java VM: Java HotSpot(TM) 64-Bit Server VM (25.161-b12 mixed mode windows-amd64 compressed oops)
+# Failed to write core dump. Minidumps are not enabled by default on client versions of Windows
+#
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x000000001621e800):  JavaThread "C2 CompilerThread1" daemon [_thread_in_native, id=11808, stack(0x00000000169e0000,0x0000000016ae0000)]
+
+Stack: [0x00000000169e0000,0x0000000016ae0000]
+[error occurred during error reporting (printing stack bounds), id 0xc0000005]
+
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+
+
+Current CompileTask:
+C2:    938  503       4       sun.nio.cs.UTF_8$Decoder::decode (779 bytes)
+
+
+---------------  P R O C E S S  ---------------
+
+Java Threads: ( => current thread )
+  0x000000001628d800 JavaThread "Service Thread" daemon [_thread_blocked, id=8580, stack(0x0000000016be0000,0x0000000016ce0000)]
+  0x0000000016220800 JavaThread "C1 CompilerThread2" daemon [_thread_blocked, id=12276, stack(0x0000000016ae0000,0x0000000016be0000)]
+=>0x000000001621e800 JavaThread "C2 CompilerThread1" daemon [_thread_in_native, id=11808, stack(0x00000000169e0000,0x0000000016ae0000)]
+  0x000000001621a000 JavaThread "C2 CompilerThread0" daemon [_thread_blocked, id=10052, stack(0x00000000168e0000,0x00000000169e0000)]
+  0x0000000016210000 JavaThread "Monitor Ctrl-Break" daemon [_thread_in_native, id=12256, stack(0x00000000167e0000,0x00000000168e0000)]
+  0x0000000014eda000 JavaThread "Attach Listener" daemon [_thread_blocked, id=8504, stack(0x00000000166e0000,0x00000000167e0000)]
+  0x0000000014e8f800 JavaThread "Signal Dispatcher" daemon [_thread_blocked, id=4380, stack(0x00000000165e0000,0x00000000166e0000)]
+  0x0000000014e6a800 JavaThread "Finalizer" daemon [_thread_blocked, id=11292, stack(0x00000000160e0000,0x00000000161e0000)]
+  0x0000000003132000 JavaThread "Reference Handler" daemon [_thread_blocked, id=6060, stack(0x0000000015fe0000,0x00000000160e0000)]
+  0x0000000003042800 JavaThread "main" [_thread_in_native, id=8332, stack(0x0000000002de0000,0x0000000002ee0000)]
+
+Other Threads:
+  0x0000000014e48800 VMThread [stack: 0x0000000015ee0000,0x0000000015fe0000] [id=7092]
+  0x00000000162f1800 WatcherThread [stack: 0x0000000016ce0000,0x0000000016de0000] [id=11912]
+
+VM state:not at safepoint (normal execution)
+
+VM Mutex/Monitor currently owned by a thread: None
+
+Heap:
+ PSYoungGen      total 14336K, used 9192K [0x00000000f0180000, 0x00000000f1180000, 0x0000000100000000)
+  eden space 12288K, 58% used [0x00000000f0180000,0x00000000f087bce8,0x00000000f0d80000)
+  from space 2048K, 99% used [0x00000000f0d80000,0x00000000f0f7e458,0x00000000f0f80000)
+  to   space 2048K, 0% used [0x00000000f0f80000,0x00000000f0f80000,0x00000000f1180000)
+ ParOldGen       total 32768K, used 593K [0x00000000d0400000, 0x00000000d2400000, 0x00000000f0180000)
+  object space 32768K, 1% used [0x00000000d0400000,0x00000000d0494428,0x00000000d2400000)
+ Metaspace       used 7399K, capacity 7592K, committed 7808K, reserved 1056768K
+  class space    used 824K, capacity 892K, committed 896K, reserved 1048576K
+
+Card table byte_map: [0x0000000012500000,0x0000000012680000] byte_map_base: 0x0000000011e7e000
+
+Marking Bits: (ParMarkBitMap*) 0x0000000054ddf860
+ Begin Bits: [0x0000000012b80000, 0x0000000013770000)
+ End Bits:   [0x0000000013770000, 0x0000000014360000)
+
+Polling page: 0x0000000000c20000
+
+CodeCache: size=245760Kb used=2521Kb max_used=2521Kb free=243238Kb
+ bounds [0x0000000003140000, 0x00000000033c0000, 0x0000000012140000]
+ total_blobs=826 nmethods=502 adapters=238
+ compilation: enabled
+
+Compilation events (10 events):
+Event: 0.914 Thread 0x0000000016220800  499       3       java.lang.Package::isSealed (13 bytes)
+Event: 0.914 Thread 0x0000000016220800 nmethod 499 0x00000000033b0d10 code [0x00000000033b0e60, 0x00000000033b1010]
+Event: 0.914 Thread 0x0000000016220800  500       3       java.net.URLClassLoader::isSealed (72 bytes)
+Event: 0.915 Thread 0x0000000016220800 nmethod 500 0x00000000033b1090 code [0x00000000033b12c0, 0x00000000033b1eb8]
+Event: 0.915 Thread 0x0000000016220800  501       3       java.lang.ClassLoader::compareCerts (149 bytes)
+Event: 0.915 Thread 0x0000000016220800 nmethod 501 0x00000000033b23d0 code [0x00000000033b25a0, 0x00000000033b2e58]
+Event: 0.917 Thread 0x0000000016220800  502       3       java.net.URLStreamHandler::toExternalForm (219 bytes)
+Event: 0.918 Thread 0x000000001621a000 nmethod 498 0x00000000033b6150 code [0x00000000033b62c0, 0x00000000033b66b8]
+Event: 0.919 Thread 0x0000000016220800 nmethod 502 0x00000000033b69d0 code [0x00000000033b6d20, 0x00000000033ba2c8]
+Event: 0.926 Thread 0x000000001621e800  503       4       sun.nio.cs.UTF_8$Decoder::decode (779 bytes)
+
+GC Heap History (2 events):
+Event: 0.805 GC heap before
+{Heap before GC invocations=1 (full 0):
+ PSYoungGen      total 14336K, used 12288K [0x00000000f0180000, 0x00000000f1180000, 0x0000000100000000)
+  eden space 12288K, 100% used [0x00000000f0180000,0x00000000f0d80000,0x00000000f0d80000)
+  from space 2048K, 0% used [0x00000000f0f80000,0x00000000f0f80000,0x00000000f1180000)
+  to   space 2048K, 0% used [0x00000000f0d80000,0x00000000f0d80000,0x00000000f0f80000)
+ ParOldGen       total 32768K, used 0K [0x00000000d0400000, 0x00000000d2400000, 0x00000000f0180000)
+  object space 32768K, 0% used [0x00000000d0400000,0x00000000d0400000,0x00000000d2400000)
+ Metaspace       used 6268K, capacity 6472K, committed 6656K, reserved 1056768K
+  class space    used 673K, capacity 732K, committed 768K, reserved 1048576K
+Event: 0.810 GC heap after
+Heap after GC invocations=1 (full 0):
+ PSYoungGen      total 14336K, used 2041K [0x00000000f0180000, 0x00000000f1180000, 0x0000000100000000)
+  eden space 12288K, 0% used [0x00000000f0180000,0x00000000f0180000,0x00000000f0d80000)
+  from space 2048K, 99% used [0x00000000f0d80000,0x00000000f0f7e458,0x00000000f0f80000)
+  to   space 2048K, 0% used [0x00000000f0f80000,0x00000000f0f80000,0x00000000f1180000)
+ ParOldGen       total 32768K, used 593K [0x00000000d0400000, 0x00000000d2400000, 0x00000000f0180000)
+  object space 32768K, 1% used [0x00000000d0400000,0x00000000d0494428,0x00000000d2400000)
+ Metaspace       used 6268K, capacity 6472K, committed 6656K, reserved 1056768K
+  class space    used 673K, capacity 732K, committed 768K, reserved 1048576K
+}
+
+Deoptimization events (0 events):
+No events
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (6 events):
+Event: 0.036 Thread 0x0000000003042800 Exception <a 'java/lang/NoSuchMethodError': Method sun.misc.Unsafe.defineClass(Ljava/lang/String;[BII)Ljava/lang/Class; name or signature does not match> (0x00000000f0187ca0) thrown at [C:\re\workspace\8-2-build-windows-amd64-cygwin\jdk8u161\10277\hotspot
+Event: 0.036 Thread 0x0000000003042800 Exception <a 'java/lang/NoSuchMethodError': Method sun.misc.Unsafe.prefetchRead(Ljava/lang/Object;J)V name or signature does not match> (0x00000000f0187f88) thrown at [C:\re\workspace\8-2-build-windows-amd64-cygwin\jdk8u161\10277\hotspot\src\share\vm\prim
+Event: 0.393 Thread 0x0000000003042800 Exception <a 'java/security/PrivilegedActionException'> (0x00000000f0673f58) thrown at [C:\re\workspace\8-2-build-windows-amd64-cygwin\jdk8u161\10277\hotspot\src\share\vm\prims\jvm.cpp, line 1390]
+Event: 0.393 Thread 0x0000000003042800 Exception <a 'java/security/PrivilegedActionException'> (0x00000000f0674350) thrown at [C:\re\workspace\8-2-build-windows-amd64-cygwin\jdk8u161\10277\hotspot\src\share\vm\prims\jvm.cpp, line 1390]
+Event: 0.394 Thread 0x0000000003042800 Exception <a 'java/security/PrivilegedActionException'> (0x00000000f0676428) thrown at [C:\re\workspace\8-2-build-windows-amd64-cygwin\jdk8u161\10277\hotspot\src\share\vm\prims\jvm.cpp, line 1390]
+Event: 0.394 Thread 0x0000000003042800 Exception <a 'java/security/PrivilegedActionException'> (0x00000000f0676820) thrown at [C:\re\workspace\8-2-build-windows-amd64-cygwin\jdk8u161\10277\hotspot\src\share\vm\prims\jvm.cpp, line 1390]
+
+Events (10 events):
+Event: 0.931 loading class com/google/common/base/Supplier
+Event: 0.931 loading class com/google/common/base/Supplier done
+Event: 0.932 loading class com/google/common/base/Ticker
+Event: 0.932 loading class com/google/common/base/Ticker done
+Event: 0.932 loading class com/google/common/cache/CacheBuilder$3
+Event: 0.932 loading class com/google/common/cache/CacheBuilder$3 done
+Event: 0.933 loading class com/google/common/cache/Cache
+Event: 0.933 loading class com/google/common/cache/Cache done
+Event: 0.934 loading class com/google/common/cache/LoadingCache
+Event: 0.934 loading class com/google/common/cache/LoadingCache done
+
+
+Dynamic libraries:
+0x00007ff7ee610000 - 0x00007ff7ee647000 	C:\jdk\bin\java.exe
+0x00007fffe69d0000 - 0x00007fffe6bb1000 	C:\Windows\SYSTEM32\ntdll.dll
+0x00007fffe3e70000 - 0x00007fffe3f22000 	C:\Windows\System32\KERNEL32.DLL
+0x00007fffe3650000 - 0x00007fffe38c3000 	C:\Windows\System32\KERNELBASE.dll
+0x00007fffe5cb0000 - 0x00007fffe5d51000 	C:\Windows\System32\ADVAPI32.dll
+0x00007fffe6830000 - 0x00007fffe68ce000 	C:\Windows\System32\msvcrt.dll
+0x00007fffe3f30000 - 0x00007fffe3f8b000 	C:\Windows\System32\sechost.dll
+0x00007fffe5f80000 - 0x00007fffe60a4000 	C:\Windows\System32\RPCRT4.dll
+0x00007fffe6690000 - 0x00007fffe6820000 	C:\Windows\System32\USER32.dll
+0x00007fffe2ea0000 - 0x00007fffe2ec0000 	C:\Windows\System32\win32u.dll
+0x00007fffe5bd0000 - 0x00007fffe5bf8000 	C:\Windows\System32\GDI32.dll
+0x00007fffe3c10000 - 0x00007fffe3da2000 	C:\Windows\System32\gdi32full.dll
+0x00007fffe2e00000 - 0x00007fffe2e9f000 	C:\Windows\System32\msvcp_win.dll
+0x00007fffe3920000 - 0x00007fffe3a1a000 	C:\Windows\System32\ucrtbase.dll
+0x00007fffd6d80000 - 0x00007fffd6fe9000 	C:\Windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.17134.1_none_e4da93291059d8fb\COMCTL32.dll
+0x00007fffe6230000 - 0x00007fffe6553000 	C:\Windows\System32\combase.dll
+0x00007fffe35d0000 - 0x00007fffe364a000 	C:\Windows\System32\bcryptPrimitives.dll
+0x00007fffe5dc0000 - 0x00007fffe5ded000 	C:\Windows\System32\IMM32.DLL
+0x0000000054e60000 - 0x0000000054f32000 	C:\jdk\jre\bin\msvcr100.dll
+0x00000000545c0000 - 0x0000000054e5f000 	C:\jdk\jre\bin\server\jvm.dll
+0x00007fffe5df0000 - 0x00007fffe5df8000 	C:\Windows\System32\PSAPI.DLL
+0x00007fffdfa90000 - 0x00007fffdfab3000 	C:\Windows\SYSTEM32\WINMM.dll
+0x00007fffd2710000 - 0x00007fffd271a000 	C:\Windows\SYSTEM32\VERSION.dll
+0x00007fffdeca0000 - 0x00007fffdeca9000 	C:\Windows\SYSTEM32\WSOCK32.dll
+0x00007fffe68d0000 - 0x00007fffe693c000 	C:\Windows\System32\WS2_32.dll
+0x00007fffdfa60000 - 0x00007fffdfa8a000 	C:\Windows\SYSTEM32\WINMMBASE.dll
+0x00007fffe38d0000 - 0x00007fffe3919000 	C:\Windows\System32\cfgmgr32.dll
+0x00000000545b0000 - 0x00000000545bf000 	C:\jdk\jre\bin\verify.dll
+0x0000000054580000 - 0x00000000545a9000 	C:\jdk\jre\bin\java.dll
+0x0000000054550000 - 0x0000000054573000 	C:\jdk\jre\bin\instrument.dll
+0x0000000054530000 - 0x0000000054546000 	C:\jdk\jre\bin\zip.dll
+0x00007fffe41d0000 - 0x00007fffe5610000 	C:\Windows\System32\SHELL32.dll
+0x00007fffe5c00000 - 0x00007fffe5ca9000 	C:\Windows\System32\shcore.dll
+0x00007fffe2ec0000 - 0x00007fffe35cd000 	C:\Windows\System32\windows.storage.dll
+0x00007fffe6940000 - 0x00007fffe6991000 	C:\Windows\System32\shlwapi.dll
+0x00007fffe2d40000 - 0x00007fffe2d51000 	C:\Windows\System32\kernel.appcore.dll
+0x00007fffe2d60000 - 0x00007fffe2d7f000 	C:\Windows\System32\profapi.dll
+0x00007fffe2cf0000 - 0x00007fffe2d3c000 	C:\Windows\System32\powrprof.dll
+0x00007fffe2ce0000 - 0x00007fffe2cea000 	C:\Windows\System32\FLTLIB.DLL
+0x00007fffdc9a0000 - 0x00007fffdc9ba000 	C:\idea\IntelliJ IDEA 2020.1\bin\breakgen64.dll
+0x0000000054510000 - 0x000000005452a000 	C:\jdk\jre\bin\net.dll
+0x00007fffe24e0000 - 0x00007fffe2546000 	C:\Windows\system32\mswsock.dll
+0x00007fffe2690000 - 0x00007fffe26a7000 	C:\Windows\SYSTEM32\CRYPTSP.dll
+0x00007fffe20c0000 - 0x00007fffe20f3000 	C:\Windows\system32\rsaenh.dll
+0x00007fffe27c0000 - 0x00007fffe27e5000 	C:\Windows\SYSTEM32\bcrypt.dll
+0x00007fffe2c10000 - 0x00007fffe2c38000 	C:\Windows\SYSTEM32\USERENV.dll
+0x00007fffe26b0000 - 0x00007fffe26bb000 	C:\Windows\SYSTEM32\CRYPTBASE.dll
+0x00007fffe2260000 - 0x00007fffe2298000 	C:\Windows\SYSTEM32\IPHLPAPI.DLL
+0x00007fffe3e60000 - 0x00007fffe3e68000 	C:\Windows\System32\NSI.dll
+0x00007fffdd320000 - 0x00007fffdd336000 	C:\Windows\SYSTEM32\dhcpcsvc6.DLL
+0x00007fffdd300000 - 0x00007fffdd31a000 	C:\Windows\SYSTEM32\dhcpcsvc.DLL
+0x00000000544e0000 - 0x00000000544f1000 	C:\jdk\jre\bin\nio.dll
+0x00007fffded30000 - 0x00007fffded3a000 	C:\Users\langxiaowei\AppData\Local\Temp\jansi-1.17.1-2902485132926341025.dll
+0x00007fffded20000 - 0x00007fffded2a000 	C:\Users\langxiaowei\AppData\Local\Temp\jansi-1.17.1-755106570518886862.dll
+
+VM Arguments:
+jvm_args: -Dmaven.multiModuleProjectDirectory=Z:\Windows10\Idea-WorkSpace\fmmall3\shopcart-del -Dmaven.home=C:\idea\IntelliJ IDEA 2020.1\plugins\maven\lib\maven3 -Dclassworlds.conf=C:\idea\IntelliJ IDEA 2020.1\plugins\maven\lib\maven3\bin\m2.conf -Dmaven.ext.class.path=C:\idea\IntelliJ IDEA 2020.1\plugins\maven\lib\maven-event-listener.jar -javaagent:C:\idea\IntelliJ IDEA 2020.1\lib\idea_rt.jar=53153:C:\idea\IntelliJ IDEA 2020.1\bin -Dfile.encoding=UTF-8 
+java_command: org.codehaus.classworlds.Launcher -Didea.version2020.1 -s C:\Maven\apache-maven-3.6.3\conf\settings.xml -Dmaven.repo.local=C:\Maven\apache-maven-3.6.3\localRepo -DskipTests=true clean
+java_class_path (initial): C:\idea\IntelliJ IDEA 2020.1\plugins\maven\lib\maven3\boot\plexus-classworlds-2.6.0.jar;C:\idea\IntelliJ IDEA 2020.1\lib\idea_rt.jar
+Launcher Type: SUN_STANDARD
+
+Environment Variables:
+JAVA_HOME=C:\jdk
+PATH=C:\ProgramData\Oracle\Java\javapath;C:\Program Files\Parallels\Parallels Tools\Applications;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\jdk\bin;C:\Node\;C:\ProgramData\chocolatey\bin;C:\Program Files\RabbitMQ Server\rabbitmq_server-4.1.4\sbin;C:\Users\langxiaowei\AppData\Local\Microsoft\WindowsApps;C:\Users\langxiaowei\AppData\Roaming\npm
+USERNAME=langxiaowei
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 142 Stepping 10, GenuineIntel
+
+
+
+---------------  S Y S T E M  ---------------
+
+OS: Windows 10.0 , 64 bit Build 17134 (10.0.17134.1)
+
+CPU:total 4 (initial active 4) (4 cores per cpu, 1 threads per core) family 6 model 142 stepping 10, cmov, cx8, fxsr, mmx, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, avx, avx2, aes, clmul, erms, 3dnowpref, lzcnt, tsc, bmi1, bmi2, adx
+
+Memory: 4k page, physical 3122516k(154448k free), swap 12559700k(3424k free)
+
+vm_info: Java HotSpot(TM) 64-Bit Server VM (25.161-b12) for windows-amd64 JRE (1.8.0_161-b12), built on Dec 19 2017 17:52:25 by "java_re" with MS VC++ 10.0 (VS2010)
+
+time: Mon Oct 20 22:33:12 2025
+elapsed time: 0 seconds (0d 0h 0m 0s)
+

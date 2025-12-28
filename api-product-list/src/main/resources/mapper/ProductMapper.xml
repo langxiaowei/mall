@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.qfedu.fmmall.productlist.dao.ProductMapper">
+
+    <resultMap id="ProductResultMap" type="com.qfedu.fmmall.entity.Product">
+        <id     column="product_id"       property="productId"/>
+        <result column="product_name"     property="productName"/>
+        <result column="category_id"      property="categoryId"/>
+        <result column="root_category_id" property="rootCategoryId"/>
+        <result column="sold_num"         property="soldNum"/>
+        <result column="product_status"   property="productStatus"/>
+        <result column="create_time"      property="createTime"/>
+        <result column="update_time"      property="updateTime"/>
+    </resultMap>
+
+    <select id="listByCategoryId" resultMap="ProductResultMap">
+    SELECT
+      product_id,
+      product_name,
+      category_id,
+      root_category_id,
+      sold_num,
+      product_status,
+      create_time,
+      update_time
+    FROM product
+    WHERE category_id = #{categoryId}
+    LIMIT #{start}, #{limit}
+    </select>
+
+      <select id="countByCategoryId" resultType="int">
+            SELECT COUNT(*)
+            FROM product
+            WHERE category_id = #{categoryId}
+       </select>
+
+    <select id="selectByPrimaryKey"
+            parameterType="string"
+            resultMap="ProductResultMap">
+    SELECT
+        product_id,
+        product_name,
+        category_id,
+        root_category_id,
+        sold_num,
+        product_status,
+        create_time,
+        update_time
+    FROM product
+    WHERE product_id = #{productId}
+    </select>
+
+    <!-- ★ 新增：查出所有商品，给 ES 导数用 -->
+    <select id="selectAll" resultMap="ProductResultMap">
+        select
+            product_id,
+            product_name,
+            category_id,
+            root_category_id,
+            sold_num,
+            product_status,
+            create_time,
+            update_time
+        from product
+    </select>
+
+</mapper>
+

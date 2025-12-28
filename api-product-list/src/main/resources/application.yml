@@ -1,0 +1,33 @@
+server:
+  port: 9201   # �Լ��Ҹ�ûռ�õĶ˿ڣ���ͱ��΢�����ͻ
+
+spring:
+  application:
+    name: api-product-list   # ���������Eureka��Gateway��ʶ��ķ�����
+  datasource:
+    driver-class-name: com.mysql.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/fmmall2?useUnicode=true&characterEncoding=utf-8&serverTimezone=Asia/Shanghai
+    username: root
+    password: root
+  elasticsearch:
+    rest:
+      uris: http://localhost:9200
+
+  mvc:
+    pathmatch:
+      matching-strategy: ant_path_matcher   # ����� SpringBoot 2.x + springfox/swagger ������Ҫ���
+
+mybatis:
+  # ɨ�� mapper.xml
+  mapper-locations: classpath*:mapper/*.xml
+  # ʵ�������ڰ��������� Product �� fmmall-entity ������Ǹ�������
+  type-aliases-package: com.qfedu.fmmall.entity
+  configuration:
+    map-underscore-to-camel-case: true
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://zhangsan:123456@localhost:7001/eureka # �����Լ���Eureka��ַ��
+  instance:
+    prefer-ip-address: true

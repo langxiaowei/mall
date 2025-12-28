@@ -1,0 +1,157 @@
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (malloc) failed to allocate 1048576 bytes for AllocateHeap
+# Possible reasons:
+#   The system is out of physical RAM or swap space
+#   In 32 bit mode, the process size limit was hit
+# Possible solutions:
+#   Reduce memory load on the system
+#   Increase physical memory or swap space
+#   Check if swap backing store is full
+#   Use 64 bit Java on a 64 bit OS
+#   Decrease Java heap size (-Xmx/-Xms)
+#   Decrease number of Java threads
+#   Decrease Java thread stack sizes (-Xss)
+#   Set larger code cache with -XX:ReservedCodeCacheSize=
+# This output file may be truncated or incomplete.
+#
+#  Out of Memory Error (memory/allocation.inline.hpp:61), pid=9888, tid=0x000000000000091c
+#
+# JRE version:  (8.0_161-b12) (build )
+# Java VM: Java HotSpot(TM) 64-Bit Server VM (25.161-b12 mixed mode windows-amd64 compressed oops)
+# Failed to write core dump. Minidumps are not enabled by default on client versions of Windows
+#
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x000000000114e000):  JavaThread "Unknown thread" [_thread_in_vm, id=2332, stack(0x0000000002ce0000,0x0000000002de0000)]
+
+Stack: [0x0000000002ce0000,0x0000000002de0000]
+[error occurred during error reporting (printing stack bounds), id 0xc0000005]
+
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+
+
+---------------  P R O C E S S  ---------------
+
+Java Threads: ( => current thread )
+
+Other Threads:
+
+=>0x000000000114e000 (exited) JavaThread "Unknown thread" [_thread_in_vm, id=2332, stack(0x0000000002ce0000,0x0000000002de0000)]
+
+VM state:not at safepoint (normal execution)
+
+VM Mutex/Monitor currently owned by a thread: None
+
+Heap:
+ PSYoungGen      total 14336K, used 245K [0x00000000f0180000, 0x00000000f1180000, 0x0000000100000000)
+  eden space 12288K, 2% used [0x00000000f0180000,0x00000000f01bd718,0x00000000f0d80000)
+  from space 2048K, 0% used [0x00000000f0f80000,0x00000000f0f80000,0x00000000f1180000)
+  to   space 2048K, 0% used [0x00000000f0d80000,0x00000000f0d80000,0x00000000f0f80000)
+ ParOldGen       total 32768K, used 0K [0x00000000d0400000, 0x00000000d2400000, 0x00000000f0180000)
+  object space 32768K, 0% used [0x00000000d0400000,0x00000000d0400000,0x00000000d2400000)
+ Metaspace       used 770K, capacity 4480K, committed 4480K, reserved 1056768K
+  class space    used 75K, capacity 384K, committed 384K, reserved 1048576K
+
+Card table byte_map: [0x00000000122a0000,0x0000000012420000] byte_map_base: 0x0000000011c1e000
+
+Marking Bits: (ParMarkBitMap*) 0x0000000054ddf860
+ Begin Bits: [0x0000000012920000, 0x0000000013510000)
+ End Bits:   [0x0000000013510000, 0x0000000014100000)
+
+Polling page: 0x0000000000c60000
+
+CodeCache: size=245760Kb used=328Kb max_used=328Kb free=245431Kb
+ bounds [0x0000000002ee0000, 0x0000000003150000, 0x0000000011ee0000]
+ total_blobs=57 nmethods=0 adapters=38
+ compilation: enabled
+
+Compilation events (0 events):
+No events
+
+GC Heap History (0 events):
+No events
+
+Deoptimization events (0 events):
+No events
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (0 events):
+No events
+
+Events (10 events):
+Event: 0.030 loading class java/lang/Short
+Event: 0.030 loading class java/lang/Short done
+Event: 0.030 loading class java/lang/Integer
+Event: 0.030 loading class java/lang/Integer done
+Event: 0.030 loading class java/lang/Long
+Event: 0.030 loading class java/lang/Long done
+Event: 0.031 loading class java/lang/NullPointerException
+Event: 0.031 loading class java/lang/NullPointerException done
+Event: 0.031 loading class java/lang/ArithmeticException
+Event: 0.031 loading class java/lang/ArithmeticException done
+
+
+Dynamic libraries:
+0x00007ff7ee610000 - 0x00007ff7ee647000 	C:\jdk\bin\java.exe
+0x00007fffe69d0000 - 0x00007fffe6bb1000 	C:\Windows\SYSTEM32\ntdll.dll
+0x00007fffe3e70000 - 0x00007fffe3f22000 	C:\Windows\System32\KERNEL32.DLL
+0x00007fffe3650000 - 0x00007fffe38c3000 	C:\Windows\System32\KERNELBASE.dll
+0x00007fffe5cb0000 - 0x00007fffe5d51000 	C:\Windows\System32\ADVAPI32.dll
+0x00007fffe6830000 - 0x00007fffe68ce000 	C:\Windows\System32\msvcrt.dll
+0x00007fffe3f30000 - 0x00007fffe3f8b000 	C:\Windows\System32\sechost.dll
+0x00007fffe5f80000 - 0x00007fffe60a4000 	C:\Windows\System32\RPCRT4.dll
+0x00007fffe6690000 - 0x00007fffe6820000 	C:\Windows\System32\USER32.dll
+0x00007fffe2ea0000 - 0x00007fffe2ec0000 	C:\Windows\System32\win32u.dll
+0x00007fffe5bd0000 - 0x00007fffe5bf8000 	C:\Windows\System32\GDI32.dll
+0x00007fffe3c10000 - 0x00007fffe3da2000 	C:\Windows\System32\gdi32full.dll
+0x00007fffe2e00000 - 0x00007fffe2e9f000 	C:\Windows\System32\msvcp_win.dll
+0x00007fffe3920000 - 0x00007fffe3a1a000 	C:\Windows\System32\ucrtbase.dll
+0x00007fffd6d80000 - 0x00007fffd6fe9000 	C:\Windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.17134.1_none_e4da93291059d8fb\COMCTL32.dll
+0x00007fffe6230000 - 0x00007fffe6553000 	C:\Windows\System32\combase.dll
+0x00007fffe35d0000 - 0x00007fffe364a000 	C:\Windows\System32\bcryptPrimitives.dll
+0x00007fffe5dc0000 - 0x00007fffe5ded000 	C:\Windows\System32\IMM32.DLL
+0x0000000054e60000 - 0x0000000054f32000 	C:\jdk\jre\bin\msvcr100.dll
+0x00000000545c0000 - 0x0000000054e5f000 	C:\jdk\jre\bin\server\jvm.dll
+0x00007fffe5df0000 - 0x00007fffe5df8000 	C:\Windows\System32\PSAPI.DLL
+0x00007fffdfa90000 - 0x00007fffdfab3000 	C:\Windows\SYSTEM32\WINMM.dll
+0x00007fffd2710000 - 0x00007fffd271a000 	C:\Windows\SYSTEM32\VERSION.dll
+0x00007fffdfa60000 - 0x00007fffdfa8a000 	C:\Windows\SYSTEM32\WINMMBASE.dll
+0x00007fffdeca0000 - 0x00007fffdeca9000 	C:\Windows\SYSTEM32\WSOCK32.dll
+0x00007fffe38d0000 - 0x00007fffe3919000 	C:\Windows\System32\cfgmgr32.dll
+0x00007fffe68d0000 - 0x00007fffe693c000 	C:\Windows\System32\ws2_32.DLL
+0x00000000545b0000 - 0x00000000545bf000 	C:\jdk\jre\bin\verify.dll
+0x0000000054580000 - 0x00000000545a9000 	C:\jdk\jre\bin\java.dll
+0x0000000054530000 - 0x0000000054546000 	C:\jdk\jre\bin\zip.dll
+
+VM Arguments:
+jvm_args: -Dmaven.multiModuleProjectDirectory=Z:\Windows10\Idea-WorkSpace\fmmall3\api-order-submit -Dmaven.home=C:\idea\IntelliJ IDEA 2020.1\plugins\maven\lib\maven3 -Dclassworlds.conf=C:\idea\IntelliJ IDEA 2020.1\plugins\maven\lib\maven3\bin\m2.conf -Dmaven.ext.class.path=C:\idea\IntelliJ IDEA 2020.1\plugins\maven\lib\maven-event-listener.jar -Dfile.encoding=UTF-8 
+java_command: org.codehaus.classworlds.Launcher -Didea.version2020.1 -s C:\Maven\apache-maven-3.6.3\conf\settings.xml -Dmaven.repo.local=C:\Maven\apache-maven-3.6.3\localRepo -DskipTests=true install
+java_class_path (initial): C:\idea\IntelliJ IDEA 2020.1\plugins\maven\lib\maven3\boot\plexus-classworlds-2.6.0.jar
+Launcher Type: SUN_STANDARD
+
+Environment Variables:
+JAVA_HOME=C:\jdk
+PATH=C:\ProgramData\Oracle\Java\javapath;C:\Program Files\Parallels\Parallels Tools\Applications;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\jdk\bin;C:\Node\;C:\ProgramData\chocolatey\bin;C:\Program Files\RabbitMQ Server\rabbitmq_server-4.1.4\sbin;C:\Users\langxiaowei\AppData\Local\Microsoft\WindowsApps;C:\Users\langxiaowei\AppData\Roaming\npm
+USERNAME=langxiaowei
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 142 Stepping 10, GenuineIntel
+
+
+
+---------------  S Y S T E M  ---------------
+
+OS: Windows 10.0 , 64 bit Build 17134 (10.0.17134.1)
+
+CPU:total 4 (initial active 4) (4 cores per cpu, 1 threads per core) family 6 model 142 stepping 10, cmov, cx8, fxsr, mmx, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, avx, avx2, aes, clmul, erms, 3dnowpref, lzcnt, tsc, bmi1, bmi2, adx
+
+Memory: 4k page, physical 3122516k(253964k free), swap 12559700k(5556k free)
+
+vm_info: Java HotSpot(TM) 64-Bit Server VM (25.161-b12) for windows-amd64 JRE (1.8.0_161-b12), built on Dec 19 2017 17:52:25 by "java_re" with MS VC++ 10.0 (VS2010)
+
+time: Mon Oct 20 22:28:08 2025
+elapsed time: 0 seconds (0d 0h 0m 0s)
+

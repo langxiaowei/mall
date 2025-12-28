@@ -1,0 +1,44 @@
+server:
+  port: 9068
+spring:
+  application:
+    name: order-close
+  datasource:
+    driver-class-name: com.mysql.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/fmmall2?characterEncoding=utf-8
+    username: root
+    password: root
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: rabbitmq
+    password: rabbitmq
+    virtual-host: host1
+
+    # 开启消息确认
+    publisher-confirm-type: correlated
+    publisher-returns: true
+
+    # JSON 序列化（可选，但推荐）
+    autoconfigure:
+      exclude: org.springframework.boot.autoconfigure.gson.GsonAutoConfiguration
+eureka:
+  client:
+    service-url:
+      defaultZone: http://zhangsan:123456@localhost:7001/eureka
+feign:
+  hystrix:
+    enabled: true
+  client:
+    config:
+      default:
+        connectTimeout: 5000   # 连接超时 5s
+        readTimeout: 10000     # 读取超时 10s
+
+hystrix:
+  command:
+    default:
+      execution:
+        isolation:
+          thread:
+            timeoutInMilliseconds: 15000   # Hystrix 总超时 10s
